@@ -1,0 +1,86 @@
+{
+  "description": "An illustration featuring an underwater scene with a bright, golden, slightly tilted lighthouse structure at the center. The lighthouse is surrounded by vibrant marine life, including various fish, jellyfish, and a large whale in the background. Four stylized young people are interacting in the scene. One is floating near the top-left, one is swimming/floating towards the right, and one is sitting/kneeling on the seabed in the foreground. Two of the young people are near floating, glowing spheres containing small, smiling blue octopus characters. The overall color palette is bright and saturated, dominated by blues, greens, yellows, and pinks, suggesting a fantastical or anime-style setting.",
+  "elements": [
+    {
+      "type": "structure",
+      "name": "Lighthouse",
+      "color": "Golden/Yellow",
+      "details": "Tall, cylindrical structure, slightly tilted, emitting a glow, with some visible text/symbols on its side (partially visible, looks like 'PHRS' or similar)."
+    },
+    {
+      "type": "text",
+      "description": "A transparent retro-style logo with the words 'PHAROS ATLANTIC'. 'PHAROS' is in orange with a dark red shadow, and 'ATLANTIC' is in light blue with a darker blue shadow. Both words are angled upwards from left to right. The background have small Aqua Blue starbursts scattered around.",
+      "style": {
+        "position": "center",
+        "font_size": "large",
+        "emphasis": "bold"
+      }
+    },
+    {
+      "type": "text",
+      "description": "The transparent the word 'GIVEAWAY' rendered in a bold, three-dimensional style with a translucent, holographic effect. The letters exhibit a gradient of pastel colors, predominantly pinks, blues, and purples, giving them a shiny, almost iridescent appearance. There's a subtle shadow beneath each letter, suggesting they are slightly raised from the background. The edges of the letters have a clear, glass-like quality, with light reflections visible on their surfaces."
+      "style": {
+        "position": "footer",
+        "font_size": "small",
+        "emphasis": "bold"
+      }
+    },
+    {
+      "type": "structure",
+      "name": "flag",
+      "color": "Red/Yellow",
+      "details": "small, A flag VietNam behind Lighthouse."
+    },
+    {
+      "type": "character",
+      "description": "Young person, light brown/blonde hair, wearing brown and green clothes, floating on the left side."
+    },
+    {
+      "type": "character",
+      "description": "Young person, purple hair, wearing orange/blue clothes, swimming/floating on the right side."
+    },
+    {
+      "type": "character",
+      "description": "Young person, green hair, swimming/floating in the foreground on the left."
+    },
+    {
+      "type": "character",
+      "description": "Young person, green hair, swimming/floating in the foreground on the top left side."
+    },
+    {
+      "type": "octopus",
+      "description": "Small, smiling, blue octopus character, floating inside a glowing, transparent sphere (two instances near the young people on the right and left foreground)."
+    },
+    {
+      "type": "marine_life",
+      "name": "Whale",
+      "details": "Large, blue/grey whale in the middle background, partially obscured by the lighthouse."
+    },
+    {
+      "type": "marine_life",
+      "name": "Whale",
+      "details": "Small, blue/grey whale in the middle background, partially obscured by the lighthouse."
+    },
+    {
+      "type": "marine_life",
+      "name": "Fish",
+      "details": "Numerous small, silver, yellow, and pink fish swimming throughout the scene."
+    },
+    {
+      "type": "marine_life",
+      "name": "Jellyfish",
+      "details": "Several translucent and glowing jellyfish, some with pink/purple tentacles, scattered around."
+    },
+    {
+      "type": "setting",
+      "name": "Seabed/Coral",
+      "details": "Vibrant blue and green coral and rocky structures in the foreground and sides."
+    },
+    {
+      "type": "setting",
+      "name": "Water",
+      "details": "Bright blue water with light rays streaming down from the surface."
+    }
+  ],
+  "style": "Anime/Manga, Fantasy, High Saturation, Digital Illustration"
+}
